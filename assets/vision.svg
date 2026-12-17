@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="302" viewBox="0 0 960 302">
-<title>jaredz12 · Computer vision · Python and PyTorch</title>
+<title>jaredz12 · INTELLIGENT SCIENCE &amp; TECHNOLOGY</title>
+<desc>Stay hungry. Stay foolish. Trust the process. Enjoy the journey.</desc>
 <defs>
 <linearGradient id="bg" x2="1" y2=".3">
 <stop stop-color="#081224"/><stop offset=".52" stop-color="#101932"/><stop offset="1" stop-color="#131535"/>
@@ -10,15 +11,31 @@
 <clipPath id="edge"><rect width="960" height="302" rx="19"/></clipPath>
 <style>
 text{font-family:Consolas,"Liberation Mono",monospace;fill:#eaf6ff}
-.typed{animation:type 6s steps(21,end) infinite}
+.line{opacity:0;animation:show 18s step-end infinite}
+@keyframes show{0%{opacity:1}33.333333%,100%{opacity:0}}
+
+    .move0{animation:type0 18s steps(26,end) 0s infinite}
+    @keyframes type0{
+      0%,1%,32%,100%{transform:translateX(-390px)}
+      13%,27%{transform:translateX(0)}
+    }
+    .move1{animation:type1 18s steps(18,end) 6s infinite}
+    @keyframes type1{
+      0%,1%,32%,100%{transform:translateX(-270px)}
+      13%,27%{transform:translateX(0)}
+    }
+    .move2{animation:type2 18s steps(18,end) 12s infinite}
+    @keyframes type2{
+      0%,1%,32%,100%{transform:translateX(-270px)}
+      13%,27%{transform:translateX(0)}
+    }
 .blink{animation:blink 1s steps(2,end) infinite}
 .iris{transform-origin:729px 151px;animation:spin 42s linear infinite}
-@keyframes type{0%,6%{transform:translateX(-320px)} 41%,82%{transform:translateX(0)} 97%,100%{transform:translateX(-320px)}}
 @keyframes blink{50%{opacity:0}}
 @keyframes spin{to{transform:rotate(360deg)}}
-@media(prefers-reduced-motion:reduce){.typed,.blink,.iris{animation:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.line.first{opacity:1}}
 </style>
-<clipPath id="reveal"><rect class="typed" x="81" y="177" width="320" height="48"/></clipPath>
+<clipPath id="reveal0"><rect class="move0" x="81" y="177" width="390" height="48"/></clipPath><clipPath id="reveal1"><rect class="move1" x="81" y="177" width="270" height="48"/></clipPath><clipPath id="reveal2"><rect class="move2" x="81" y="177" width="270" height="48"/></clipPath>
 </defs>
 <g clip-path="url(#edge)">
 <rect width="960" height="302" fill="url(#bg)"/>
@@ -32,10 +49,18 @@ text{font-family:Consolas,"Liberation Mono",monospace;fill:#eaf6ff}
 <path d="M551 79V48H582 M876 48H907V79 M551 223V254H582 M876 254H907V223" stroke="#8eece8" stroke-width="2" fill="none"/>
 <g font-size="15" letter-spacing="2"><text x="609" y="54" style="fill:#86b2d3">01 / VISION</text><text x="749" y="260" style="fill:#86b2d3">[ 224² ]</text></g>
 <circle cx="55" cy="55" r="5.5" fill="#5ef1df"/>
-<text x="76" y="61" font-size="17" font-weight="bold" letter-spacing="3" style="fill:#77f6e7">COMPUTER VISION</text>
+<text x="76" y="61" font-size="18" font-weight="bold" letter-spacing="1.8" textLength="408" lengthAdjust="spacingAndGlyphs" style="fill:#77f6e7">INTELLIGENT SCIENCE &amp; TECHNOLOGY</text>
 <text x="44" y="153" font-size="85" font-weight="bold" letter-spacing="-5" style="font-family:Arial,sans-serif">jaredz12<tspan fill="#5ef1df">.</tspan></text>
 <text x="48" y="209" font-size="27" style="fill:#5ef1df">&gt;</text>
-<text x="81" y="209" font-size="26" textLength="320" lengthAdjust="spacingAndGlyphs" clip-path="url(#reveal)">From pixels to labels</text>
-<g class="typed"><rect class="blink" x="404" y="185" width="3" height="29" fill="#5ef1df"/></g>
+<g class="line first" style="animation-delay:0s">
+<text x="81" y="209" font-size="26" textLength="390" lengthAdjust="spacingAndGlyphs" clip-path="url(#reveal0)">Stay hungry. Stay foolish.</text>
+<g class="move0"><rect class="blink" x="474" y="185" width="3" height="29" fill="#5ef1df"/></g>
+</g><g class="line" style="animation-delay:6s">
+<text x="81" y="209" font-size="26" textLength="270" lengthAdjust="spacingAndGlyphs" clip-path="url(#reveal1)">Trust the process.</text>
+<g class="move1"><rect class="blink" x="354" y="185" width="3" height="29" fill="#5ef1df"/></g>
+</g><g class="line" style="animation-delay:12s">
+<text x="81" y="209" font-size="26" textLength="270" lengthAdjust="spacingAndGlyphs" clip-path="url(#reveal2)">Enjoy the journey.</text>
+<g class="move2"><rect class="blink" x="354" y="185" width="3" height="29" fill="#5ef1df"/></g>
+</g>
 <text x="49" y="263" font-size="18" letter-spacing="1.3" style="fill:#b6b6eb">PYTHON   /   PYTORCH   /   ML</text>
 </g></svg>

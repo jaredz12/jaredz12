@@ -1,4 +1,4 @@
-![jaredz12 · Computer Vision · Python · PyTorch](assets/vision.svg)
+![jaredz12 · Intelligent Science & Technology · Python · PyTorch](assets/vision.svg)
 
 ### 海南大学 · 智能科学与技术
 
